@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ramez Chreide, Data Scientist &amp; ML Engineer in Berlin</title>
+    <meta name="description" content="Ramez Chreide entwickelt große Datenpipelines und betreibt selbst gehostete LLMs. Wissenschaftliche Hilfskraft bei DATEXIS und Masterstudent Data Science in Berlin." />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="alternate" hreflang="en" href="index.html" />
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" href="images/favicon-192.png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+    <link rel="preload" href="fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      try {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Zum Inhalt springen</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="name" href="#main">Ramez Chreide</a>
+        <nav aria-label="Hauptnavigation">
+          <a href="#experience">Erfahrung</a> <a href="#projects">Projekte</a> <a href="#education">Bildung</a> <a href="#contact">Kontakt</a>
+        </nav>
+        <div class="tools">
+          <a href="index.html" lang="en" hreflang="en">English</a>
+          <button class="theme-toggle" type="button" aria-label="Zwischen hell und dunkel wechseln">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" /></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="wrap">
+      <section class="hero">
+        <div>
+          <h1>Ramez Chreide</h1>
+          <p class="role">Data Scientist &amp; ML Engineer in Berlin</p>
+          <p class="lead">Ich entwickle große Datenpipelines und betreibe selbst gehostete LLMs für 50+ gleichzeitige Nutzer. Als Informatiker begleite ich Projekte von der Datenanalyse bis zum Deployment.</p>
+          <div class="actions">
+            <a class="btn" href="Ramez_Chreide-CV-DE.pdf" download>Lebenslauf (PDF)</a>
+            <a href="https://www.linkedin.com/in/ramez-chreide/">LinkedIn</a>
+            <a href="https://github.com/RamezCh">GitHub</a>
+          </div>
+        </div>
+        <img src="images/ramez-portrait.webp" width="800" height="1200" alt="Porträt von Ramez Chreide" />
+      </section>
+
+      <section id="experience">
+        <h2>Erfahrung</h2>
+        <ol class="list">
+          <li class="row">
+            <p class="when">Jan. 2026 – heute</p>
+            <div>
+              <h3>Wissenschaftliche Hilfskraft</h3>
+              <p class="org">Forschungsgruppe DATEXIS, Berliner Hochschule für Technik</p>
+              <p>Mitarbeit an SOOFI (Sovereign Open Source Foundation Models), einem deutschen Projekt für offene LLMs.</p>
+              <ul class="points">
+                <li>Entwicklung einer <strong>GPU-beschleunigten Deduplizierungs-Pipeline</strong> für 50M+ Datensätze, um die Qualität der Trainingsdaten zu verbessern.</li>
+                <li>Deployment und Betrieb <strong>selbst gehosteter LLMs für 50+ gleichzeitige Nutzer</strong> als stabile Umgebung für KI-Agenten.</li>
+                <li>Orchestrierung von ML-Workloads und Webservices mit Kubernetes und Docker.</li>
+              </ul>
+              <p class="quiet">Der Code gehört der Forschungsgruppe und ist daher nicht öffentlich.</p>
+            </div>
+          </li>
+          <li class="row">
+            <p class="when">Sep. 2024 – Juni 2025</p>
+            <div>
+              <h3>Machine Learning Engineer Trainee</h3>
+              <p class="org">ZAKA, remote</p>
+              <ul class="points">
+                <li>Aufbau einer automatisierten ML-Pipeline mit Apache Airflow, von ETL bis zum Modelltest.</li>
+                <li>Fine-Tuning von Tesseract OCR auf arabische Handschrift.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="row">
+            <p class="when">Aug. – Dez. 2024</p>
+            <div>
+              <h3>Full-Stack Developer, Praktikum</h3>
+              <p class="org">Two of Us L.L.C, remote</p>
+              <ul class="points">
+                <li>Entwicklung von MERN-Webanwendungen mit Kunden, von den Anforderungen bis zum Livegang. Teamleitung und Code-Reviews.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="row">
+            <p class="when">Nov. 2023 – Jan. 2024</p>
+            <div>
+              <h3>Full-Stack Developer, Praktikum</h3>
+              <p class="org">Integrated Digital Systems (IDS), Beirut</p>
+              <ul class="points">
+                <li>Entwicklung eines Onlineshops mit PHP und MySQL; 30 % kürzere Ladezeit durch schnellere Abfragen.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="projects">
+        <h2>Projekte</h2>
+          <article class="feature">
+            <div>
+              <h3>Self-Hosted LLM Recommender</h3>
+              <p>GPUs angeben, Aufgabe beschreiben: Das Tool rankt die Open-Weight-LLMs, die zur Hardware passen, aus einer eigenen Datenbank mit 1.800+ Modellen. Das Ranking verbindet semantische Suche, Hardware-Fit und Collaborative Filtering.</p>
+              <p><strong>So ist es getestet:</strong> 22 API-Tests und zehn Referenzanfragen, die Rückschritte erkennen. Die Nutzerbewertungen sind bisher simuliert.</p>
+              <p class="quiet">Python, FAISS, SciPy, FastAPI, Weights &amp; Biases</p>
+              <div class="links"><a href="https://github.com/RamezCh/Private-Cluster-LLM-Recommender"><span class="sr">Self-Hosted LLM Recommender: </span>Code</a> <a href="https://github.com/RamezCh/Private-Cluster-LLM-Recommender/blob/main/docs/walkthrough.md"><span class="sr">Self-Hosted LLM Recommender: </span>Dokumentation (Englisch)</a></div>
+            </div>
+            <img src="images/projects/llm-showcase.webp" width="1600" height="977" loading="lazy" alt="LLM Recommender mit je einem empfohlenen Modell pro Hardware-Klasse" />
+          </article>
+          <article class="feature">
+            <div>
+              <h3>VARden</h3>
+              <p>Eine Desktop-App, die Umgebungsvariablen sicher verwaltet und bereits geöffnete Terminals aktualisiert. Entstanden, als ich einen KI-Coding-Agenten für Kollegen auf Windows, macOS und Linux eingeführt habe.</p>
+              <p><strong>So ist es getestet:</strong> Jede Änderung durchläuft automatische Tests auf allen drei Systemen, auch in echten Shells.</p>
+              <p class="quiet">Rust, Tauri, React, TypeScript</p>
+              <div class="links"><a href="https://ramezch.github.io/VARden/"><span class="sr">VARden: </span>Website</a> <a href="https://github.com/RamezCh/VARden"><span class="sr">VARden: </span>Code</a></div>
+            </div>
+            <img src="images/projects/varden-variables-dark.webp" width="1600" height="975" loading="lazy" alt="Liste der Umgebungsvariablen in VARden mit Status und Filtern" />
+          </article>
+          <article class="feature">
+            <div>
+              <h3>Co-Creation Space Simulator</h3>
+              <p>Was passiert mit Warteschlangen, Sitzplätzen und Lautstärke, wenn eine Mensa zum Co-Creation-Space wird? Diese Monte-Carlo-Simulation habe ich in einem 3-tägigen Hackathon entwickelt, in einem 9er-Team aus Architektur, Sozialwissenschaften, Marketing und Data Science. Gemeinsam kamen wir von der Umfrage bis zu physischen Prototypen.</p>
+              <p><strong>So ist es getestet:</strong> Jedes Layout wird 20-mal simuliert und mit 95-%-Konfidenzintervallen verglichen. Mit echten Besucherzahlen ist das Modell noch nicht kalibriert.</p>
+              <p class="quiet">Python, NumPy, FastAPI, React</p>
+              <div class="links"><a href="https://github.com/RamezCh/mensa-cocreation-simulator"><span class="sr">Co-Creation Space Simulator: </span>Code</a></div>
+            </div>
+            <img src="images/projects/cocreation.webp" width="1600" height="977" loading="lazy" alt="Grundriss einer Mensa mit Heatmap der Laufwege und Lautstärke" />
+          </article>
+
+        <h3 class="group">Weitere Projekte</h3>
+        <ul class="compact">
+            <li>
+              <h4>Dynamic Pricing Competition</h4>
+              <p>Ein Preis-Bot für ein Airline-Duopol, der gegen die Bots anderer Teams um den höchsten Umsatz antritt.</p>
+              <div class="links"><a href="https://github.com/RamezCh/Learning-Optimization"><span class="sr">Dynamic Pricing Competition: </span>Code</a></div>
+            </li>
+            <li>
+              <h4>LinearVis</h4>
+              <p>Lineare Algebra lernen, indem man Vektoren und Transformationen bewegt.</p>
+              <div class="links"><a href="https://ramezch.github.io/LinearViz/"><span class="sr">LinearVis: </span>Demo</a> <a href="https://github.com/RamezCh/LinearViz"><span class="sr">LinearVis: </span>Code</a></div>
+            </li>
+            <li>
+              <h4>Arabic Text Extractor</h4>
+              <p>Tesseract OCR, trainiert auf arabische Handschrift, mit kleiner Gradio-App.</p>
+              <div class="links"><a href="https://github.com/RamezCh/Arabic_Text_Extractor"><span class="sr">Arabic Text Extractor: </span>Code</a></div>
+            </li>
+            <li>
+              <h4>ChargeHub Berlin</h4>
+              <p>Ladesäulen nach Postleitzahl finden und Störungen melden. Umgesetzt mit Domain-Driven Design.</p>
+              <div class="links"><a href="https://github.com/RamezCh/ChargeHub_Berlin"><span class="sr">ChargeHub Berlin: </span>Code</a></div>
+            </li>
+            <li>
+              <h4>Internet Supplier Management</h4>
+              <p>Tarife, Kunden und Verträge mit Spring Boot, React und MongoDB.</p>
+              <div class="links"><a href="https://internet-supplier-management-system.onrender.com"><span class="sr">Internet Supplier Management: </span>Demo</a> <a href="https://github.com/RamezCh/Internet_Supplier_Management_System"><span class="sr">Internet Supplier Management: </span>Code</a></div>
+            </li>
+            <li>
+              <h4>Übersetzung Englisch–Französisch</h4>
+              <p>LSTM-Sequence-to-Sequence-Modell hinter einer Flask-API.</p>
+              <div class="links"><a href="https://github.com/RamezCh/flask_machine_translation_eng_fr"><span class="sr">Übersetzung Englisch–Französisch: </span>Code</a></div>
+            </li>
+        </ul>
+
+        <h3 class="group">Von Hand gebaut, ohne KI-Coding-Assistenten</h3>
+        <ul class="compact">
+            <li>
+              <h4>TradeHub</h4>
+              <p>Marktplatz mit Angeboten, Live-Chat und Bewertungen auf dem MERN-Stack.</p>
+              <div class="links"><a href="https://github.com/RamezCh/TradeHub"><span class="sr">TradeHub: </span>Code</a></div>
+            </li>
+            <li>
+              <h4>COVID Mask Detection</h4>
+              <p>Eigenes CNN in TensorFlow, das Masken erkennt, in einer Woche gebaut.</p>
+              <div class="links"><a href="https://github.com/RamezCh/Mask-Detection"><span class="sr">COVID Mask Detection: </span>Code</a></div>
+            </li>
+        </ul>
+        <p class="all"><a href="https://github.com/RamezCh?tab=repositories">Alle Repositories auf GitHub</a></p>
+      </section>
+
+      <section id="writing">
+        <h2>Texte</h2>
+        <ul class="posts">
+          <li>
+            <h3><a href="https://www.linkedin.com/posts/ramez-chreide_varden-slides-activity-7523285824831107072-PCfm">Eine Anleitung für jede Shell</a></h3>
+            <p>Warum ich VARden gebaut habe, als Kollegen beim Einrichten von API-Keys nicht weiterkamen.</p>
+          </li>
+          <li>
+            <h3><a href="https://www.linkedin.com/posts/ramez-chreide_i-was-texting-a-craftsman-about-a-custom-activity-7470853687087718400-mPNv">Mixture of Experts, erklärt an einer Preisverhandlung</a></h3>
+            <p>Was die Frage an den richtigen Freund mit Routing in einem KI-Modell zu tun hat.</p>
+          </li>
+          <li>
+            <h3><a href="https://www.linkedin.com/posts/ramez-chreide_it-took-me-217-days-to-finish-the-cybersecurity-activity-7392648583470018560-zoAp">217 Tage in kleinen Schritten</a></h3>
+            <p>Was ich gelernt habe, als ich einen Cybersecurity-Kurs Aufgabe für Aufgabe abgeschlossen habe.</p>
+          </li>
+        </ul>
+        <p class="quiet">Beiträge auf LinkedIn, auf Englisch.</p>
+      </section>
+
+      <section id="education">
+        <h2>Bildung</h2>
+        <ol class="list">
+          <li class="row">
+            <p class="when">2025 – 2027</p>
+            <div>
+              <h3>M.Sc. Data Science</h3>
+              <p>Berliner Hochschule für Technik. Aktuelle Note 1,3.</p>
+            </div>
+          </li>
+          <li class="row">
+            <p class="when">2021 – 2024</p>
+            <div>
+              <h3>B.Sc. Computer Science</h3>
+              <p>Lebanese International University. Note 1,1 (GPA 3,9 von 4,0), President’s Honor List.</p>
+            </div>
+          </li>
+          <li class="row">
+            <p class="when">2025</p>
+            <div>
+              <h3>Full-Stack Java Bootcamp</h3>
+              <p>neuefische, mit Auszeichnung.</p>
+            </div>
+          </li>
+          <li class="row">
+            <p class="when">2024</p>
+            <div>
+              <h3>DevOps Bootcamp</h3>
+              <p>Simplilearn, mit Auszeichnung.</p>
+            </div>
+          </li>
+        </ol>
+        <dl class="list facts">
+          <div class="row">
+            <dt>Zertifikate</dt>
+            <dd>AWS Certified Cloud Practitioner, TryHackMe Jr Penetration Tester</dd>
+          </div>
+          <div class="row">
+            <dt>Sprachen</dt>
+            <dd>Englisch und Arabisch (Muttersprache), Deutsch (C1)</dd>
+          </div>
+          <div class="row">
+            <dt>KI und Daten</dt>
+            <dd>Python, PyTorch, TensorFlow, scikit-learn, pandas, Hugging Face, FAISS, OpenCV, R</dd>
+          </div>
+          <div class="row">
+            <dt>Infrastruktur</dt>
+            <dd>LLM Serving, Kubernetes, Docker, AWS, GitHub Actions, Linux</dd>
+          </div>
+          <div class="row">
+            <dt>Software</dt>
+            <dd>SQL, MongoDB, FastAPI, Spring Boot, React, TypeScript, Rust</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="about">
+        <h2>Über mich</h2>
+        <p class="lead">Ich bin neugierig und hinterfrage Dinge, bis ich verstehe, wie sie funktionieren. Ich lerne gern und bleibe ruhig, wenn Probleme auftauchen.</p>
+        <p class="lead">Abseits der Arbeit gehe ich dreimal pro Woche ins Fitnessstudio, lese Bücher und spiele einmal pro Woche mit meinen Brüdern League of Legends.</p>
+      </section>
+
+      <section id="contact">
+        <h2>Kontakt</h2>
+        <p class="lead">Ich bin offen für Stellen in Data Science, ML Engineering und KI. Am schnellsten erreicht man mich über LinkedIn.</p>
+        <div class="actions">
+          <a class="btn" href="https://www.linkedin.com/in/ramez-chreide/">Nachricht auf LinkedIn</a>
+          <a href="https://github.com/RamezCh">GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="wrap">
+      <p>© 2026 Ramez Chreide</p>
+    </footer>
+
+    <script>
+      document.querySelector(".theme-toggle").addEventListener("click", function () {
+        var root = document.documentElement;
+        var t = root.dataset.theme;
+        var dark = t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+        root.dataset.theme = dark ? "light" : "dark";
+        try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+      });
+    </script>
+  </body>
+</html>

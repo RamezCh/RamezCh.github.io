@@ -1,0 +1,4 @@
+# Private or local files, never publish
+Claude outputs/
+images/Ramez PP.webp
+*.docx
