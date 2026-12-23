@@ -2,7 +2,7 @@
 
 Personal site of Ramez Chreide, Data Scientist & ML Engineer in Berlin.
 
-**Live:** https://ramezch.github.io/ramez-portfolio-website/
+**Live:** https://ramezch.github.io/
 
 ## Files
 
